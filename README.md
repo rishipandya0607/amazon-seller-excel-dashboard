@@ -14,6 +14,11 @@ How a Seller Uses This Dashboard (The Analytical Story)
 • Diagnosing Fulfillment & Checkout Friction: By pairing Order Status Distribution (Delivered vs. Pending, Shipped, Cancelled, and Returned) with Payment Sectors across 6 payment modes (UPI, Credit/Debit Cards, Net Banking, Amazon Pay, and Cash on Delivery), sellers can spot delivery delays and optimize checkout options by region.
 
 Under the Hood (Excel Architecture)
+## Dashboard Preview
+
+![Amazon Seller Dashboard](<<img width="612" height="390" alt="Screenshot 2026-12-11 172452" src="https://github.com/user-attachments/assets/fc30b21d-2453-472d-9a03-9f968b8b3698" />
+>)
+
 
 • Data Cleaning & Structuring: Standardized raw transaction logs, validated date hierarchies, and cleaned categorical fields to ensure zero broken lookups.
 • Dynamic Pivot Engine: Built linked Pivot Tables powering all five core charts and automated KPI cards.
